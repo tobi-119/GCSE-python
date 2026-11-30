@@ -1,0 +1,7 @@
+def options():
+    print("1.Domination")
+    print("2.Team deathmatch")
+    print("3.headquaters")
+
+q = options()
+choice = int(input("Pick option 1, 2 or 3"))
