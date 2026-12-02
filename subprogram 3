@@ -1,0 +1,20 @@
+def options():
+    print("1.1 player")
+    print("2.2 player")
+    print("3.Online")
+    print("4.Exiting")
+
+q = options()
+choice = int(input("Pick option 1, 2 ,3 or 4"))
+if choice == 1:
+    print("1 player selected")
+
+elif choice == 2:
+    print("2 player selected")
+
+elif choice == 3:
+    print("Online selected")
+
+else:
+    print("exiting...")
+
